@@ -18,7 +18,7 @@ To create a structural scenario for a beam model, define its analysis conditions
 8. Inspect the available results and save the structural scenario.
 
 ## Output Screenshot
-![Experiment 10 – Structural scenario](Screenshots/Experiment-10.webp)
+<img width="1600" height="796" alt="image" src="https://github.com/user-attachments/assets/49ecc1ed-d853-457b-9a02-e1ea5b0f20ae" />
 
 ## Result
 The beam structural scenario was created in SIMULIA with the model, material, boundary condition and loading setup visible.
